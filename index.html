@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>LinkedIn Growth Landing Page</title>
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f7f9fc;
+  color:#111;
+  line-height:1.5;
+}
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+section{
+  padding:70px 0;
+}
+h1,h2,h3{
+  line-height:1.2;
+}
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+  transition:.3s;
+  cursor:pointer;
+}
+.btn-primary{
+  background:linear-gradient(135deg,#0a66c2,#004182);
+  color:#fff;
+}
+.btn-primary:hover{
+  transform:translateY(-2px);
+}
+.btn-outline{
+  border:2px solid #0a66c2;
+  color:#0a66c2;
+}
+.hero{
+  background:#fff;
+}
+.hero-wrap{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.hero h1{
+  font-size:52px;
+  margin-bottom:18px;
+}
+.hero p{
+  font-size:20px;
+  color:#555;
+  margin-bottom:25px;
+}
+.hero-buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.mock-card{
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.bar{
+  height:14px;
+  border-radius:10px;
+  background:#e5eef8;
+  margin-bottom:15px;
+  overflow:hidden;
+}
+.bar span{
+  display:block;
+  height:100%;
+  background:#0a66c2;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.card{
+  background:#fff;
+  border-radius:18px;
+  padding:30px;
+  box-shadow:0 10px 20px rgba(0,0,0,.06);
+}
+.card h3{
+  font-size:34px;
+  color:#0a66c2;
+}
+.form-section{
+  background:#0a66c2;
+  color:#fff;
+}
+.form-box{
+  background:#fff;
+  color:#111;
+  padding:35px;
+  border-radius:20px;
+  margin-top:30px;
+}
+.form-box input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  font-size:16px;
+}
+.audit{
+  background:#fff;
+}
+.audit-box{
+  background:#f2f7ff;
+  padding:40px;
+  border-radius:22px;
+  text-align:center;
+}
+.badge{
+  display:inline-block;
+  background:#ffdb4d;
+  color:#111;
+  padding:8px 16px;
+  border-radius:30px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+.audit ul{
+  list-style:none;
+  margin:20px 0;
+}
+.audit li{
+  margin:10px 0;
+}
+.testimonials{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+.testimonial{
+  background:#fff;
+  border-radius:18px;
+  padding:25px;
+  box-shadow:0 10px 20px rgba(0,0,0,.06);
+}
+.faq-item{
+  background:#fff;
+  padding:20px;
+  border-radius:14px;
+  margin-bottom:12px;
+}
+footer{
+  background:#111;
+  color:#fff;
+  padding:50px 0;
+}
+footer a{
+  color:#fff;
+  text-decoration:none;
+  margin-right:18px;
+}
+#message{
+  margin-top:15px;
+  font-weight:bold;
+}
+@media(max-width:900px){
+.hero-wrap,
+.stats,
+.testimonials{
+grid-template-columns:1fr;
+}
+.hero h1{
+font-size:38px;
+}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="container hero-wrap">
+
+<div>
+<h1>Turn Your LinkedIn Into a Lead-Generating Personal Brand</h1>
+<p>We help founders, coaches, consultants, job seekers, and professionals grow from zero visibility to consistent growth through strategy, scripting, and account management.</p>
+
+<div class="hero-buttons">
+<a href="#leadform" class="btn btn-primary">Book Free Discovery Call</a>
+<a href="#leadform" class="btn btn-outline">Get My Growth Plan</a>
+</div>
+</div>
+
+<div class="mock-card">
+<h3 style="margin-bottom:20px;">Growth Dashboard</h3>
+<p style="margin-bottom:10px;">Followers Growth</p>
+<div class="bar"><span style="width:92%"></span></div>
+
+<p style="margin-bottom:10px;">Inbound Leads</p>
+<div class="bar"><span style="width:78%"></span></div>
+
+<p style="margin-bottom:10px;">Profile Views</p>
+<div class="bar"><span style="width:88%"></span></div>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center;margin-bottom:40px;">Real Results. Real Growth. Real Opportunities.</h2>
+
+<div class="stats">
+<div class="card">
+<h3>10K+</h3>
+<p>Follower growth achieved for clients</p>
+</div>
+
+<div class="card">
+<h3>3X</h3>
+<p>More profile views & inbound leads</p>
+</div>
+
+<div class="card">
+<h3>100+</h3>
+<p>Personal brands built</p>
+</div>
+
+<div class="card">
+<h3>24/7</h3>
+<p>Content systems working for you</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="form-section" id="leadform">
+<div class="container">
+<h2>Ready to Grow on LinkedIn?</h2>
+<p>Tell us your goals and get a clear growth roadmap.</p>
+
+<div class="form-box">
+<form id="leadForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<button type="submit" class="btn btn-primary" style="width:100%;">Get My Free Growth Roadmap</button>
+
+</form>
+
+<div id="message"></div>
+</div>
+</div>
+</section>
+
+<section class="audit">
+<div class="container">
+<div class="audit-box">
+<div class="badge">Limited Time Offer</div>
+
+<h2>Get a Professional LinkedIn Audit for Just ₹1</h2>
+<p style="margin-top:10px;">Find out exactly what is stopping your growth.</p>
+
+<ul>
+<li>✔ Profile review</li>
+<li>✔ Content mistakes audit</li>
+<li>✔ Positioning advice</li>
+<li>✔ Growth roadmap</li>
+<li>✔ Visibility improvement tips</li>
+</ul>
+
+<a href="https://payments.cashfree.com/forms/getaudit" class="btn btn-primary" target="_blank">Book My ₹1 Audit Now</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center;margin-bottom:35px;">What Clients Say</h2>
+
+<div class="testimonials">
+<div class="testimonial">I started getting inbound leads within weeks after optimizing my LinkedIn.</div>
+<div class="testimonial">My audience grew and I finally attracted the right clients.</div>
+<div class="testimonial">They handled strategy and content so I stayed consistent easily.</div>
+<div class="testimonial">The ₹1 audit gave me more clarity than hours of research.</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px;">Frequently Asked Questions</h2>
+
+<div class="faq-item">Who is this for?</div>
+<div class="faq-item">Can I grow from zero followers?</div>
+<div class="faq-item">Do you create content for me?</div>
+<div class="faq-item">How long does growth take?</div>
+<div class="faq-item">Is the ₹1 audit worth it?</div>
+<div class="faq-item">Do you guarantee followers?</div>
+
+</div>
+</section>
+
+<footer>
+<div class="container">
+<h2>Build Your LinkedIn Presence With Confidence</h2>
+<p style="margin:15px 0 25px;">Start from scratch or scale faster with strategy and consistency.</p>
+
+<div style="margin-bottom:20px;">
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Audit</a>
+<a href="#">Reviews</a>
+<a href="#">FAQ</a>
+<a href="#">Contact</a>
+</div>
+
+<a href="#leadform" class="btn btn-primary">Book Free Call</a>
+
+<p style="margin-top:25px;font-size:14px;">© 2026 All Rights Reserved.</p>
+</div>
+</footer>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbweVnxULGmAQEN3jbAuhS1LHErKY25hvUP4WUaslET7PZoYz4s7fMYOsYJkMVuEU1gI/exec";
+
+const form = document.getElementById("leadForm");
+const msg = document.getElementById("message");
+
+function showSuccess(){
+msg.style.color = "green";
+msg.innerText = "Thank you! Your response has been submitted.";
+form.reset();
+}
+
+function showError(){
+msg.style.color = "red";
+msg.innerText = "Something went wrong. Please try again.";
+}
+
+form.addEventListener("submit", function(e){
+e.preventDefault();
+
+const name = document.getElementById("name").value.trim();
+const email = document.getElementById("email").value.trim();
+const phone = document.getElementById("phone").value.trim();
+
+const url = SCRIPT_URL + "?" + new URLSearchParams({
+name,
+email,
+phone
+});
+
+fetch(url,{
+method:"GET",
+mode:"no-cors"
+})
+.then(() => showSuccess())
+.catch(() => showError());
+
+});
+</script>
+
+</body>
+</html>
